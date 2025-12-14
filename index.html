@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span class="count-hour-1">1</span>
+    <span class="count-hour-2">0</span>
+    :
+    <span class="count-min-1">1</span>
+    <span class="count-min-2">7</span>
+    :
+    <span class="count-sec-1">5</span>
+    <span class="count-sec-2">9</span>
+
+    <script type="text/javascript">
+function timer(){
+ var obj=document.getElementById('timer_inp');
+ obj.innerHTML--;
+
+ if(obj.innerHTML==0){alert('Hello');setTimeout(function(){},1000);}
+ else{setTimeout(timer,1000);}
+}
+setTimeout(timer,1000);
+</script>
+<div id="timer_inp">10</div>
+</body>
+</html>
